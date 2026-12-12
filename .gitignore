@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.session
+*.session-journal
+*.log
+logs/
+config.json
